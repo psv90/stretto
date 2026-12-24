@@ -1,4 +1,4 @@
-<!doctype html><html lang="pl" data-model="model-ab78ad5b.glb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Q6 Edge 3 Stretto - podgląd 3D</title><meta name="description" content="Model 3D wózka Q6 Edge 3 Stretto: zmień pozycję siedziska, kolor i osprzęt, przejedź się."><meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://psv90.github.io/stretto/"><meta property="og:title" content="Q6 Edge 3 Stretto - model 3D wózka"><meta property="og:description" content="Zmień pozycję siedziska, kolor i osprzęt, przejedź się."><meta property="og:image" content="https://psv90.github.io/stretto/link-19ec2a7c.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Osoba na niebieskim wózku elektrycznym Q6 Edge 3 Stretto"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23262626%22%2F%3E%3Cpath%20d%3D%22M10%206v11h11l2%205%22%20fill%3D%22none%22%20stroke%3D%22%231e9be0%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2223%22%20r%3D%224.5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.5%22%2F%3E%3C%2Fsvg%3E"><style>/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+<!doctype html><html lang="pl" data-film="film-618c9164.mp4" data-okladka="film-b0bb22f6.jpg" data-model="model-ab78ad5b.glb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Q6 Edge 3 Stretto - podgląd 3D</title><meta name="description" content="Model 3D wózka Q6 Edge 3 Stretto: zmień pozycję siedziska, kolor i osprzęt, przejedź się."><meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://psv90.github.io/stretto/"><meta property="og:title" content="Q6 Edge 3 Stretto - model 3D wózka"><meta property="og:description" content="Zmień pozycję siedziska, kolor i osprzęt, przejedź się."><meta property="og:image" content="https://psv90.github.io/stretto/link-19ec2a7c.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Osoba na niebieskim wózku elektrycznym Q6 Edge 3 Stretto"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23262626%22%2F%3E%3Cpath%20d%3D%22M10%206v11h11l2%205%22%20fill%3D%22none%22%20stroke%3D%22%231e9be0%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2223%22%20r%3D%224.5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.5%22%2F%3E%3C%2Fsvg%3E"><style>/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
 @layer properties;
 @layer theme, base, components, utilities;
 @layer theme {
@@ -23,6 +23,7 @@
     --tracking-tight: -0.025em;
     --leading-tight: 1.25;
     --radius-lg: 0.5rem;
+    --aspect-video: 16 / 9;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
@@ -221,8 +222,14 @@
   .bottom-0 {
     bottom: 0px;
   }
+  .left-2 {
+    left: calc(var(--spacing) * 2);
+  }
   .z-10 {
     z-index: 10;
+  }
+  .m-auto {
+    margin: auto;
   }
   .mt-1 {
     margin-top: var(--spacing);
@@ -254,6 +261,9 @@
   .hidden {
     display: none;
   }
+  .aspect-video {
+    aspect-ratio: var(--aspect-video);
+  }
   .size-5 {
     width: calc(var(--spacing) * 5);
     height: calc(var(--spacing) * 5);
@@ -282,8 +292,14 @@
   .min-h-dvh {
     min-height: 100dvh;
   }
+  .w-\[min\(94vw\,150dvh\)\] {
+    width: min(94vw, 150dvh);
+  }
   .w-full {
     width: 100%;
+  }
+  .max-w-none {
+    max-width: none;
   }
   .shrink-0 {
     flex-shrink: 0;
@@ -311,6 +327,9 @@
   }
   .justify-between {
     justify-content: space-between;
+  }
+  .justify-end {
+    justify-content: flex-end;
   }
   .justify-items-center {
     justify-items: center;
@@ -372,6 +391,9 @@
   .border-primary {
     border-color: var(--color-primary);
   }
+  .bg-black {
+    background-color: var(--color-black);
+  }
   .bg-fog {
     background-color: var(--color-fog);
   }
@@ -381,8 +403,14 @@
   .bg-primary {
     background-color: var(--color-primary);
   }
+  .bg-transparent {
+    background-color: transparent;
+  }
   .bg-white {
     background-color: var(--color-white);
+  }
+  .p-0 {
+    padding: 0px;
   }
   .p-2 {
     padding: calc(var(--spacing) * 2);
@@ -407,6 +435,9 @@
   }
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
+  }
+  .pb-3 {
+    padding-bottom: calc(var(--spacing) * 3);
   }
   .pb-8 {
     padding-bottom: calc(var(--spacing) * 8);
@@ -513,6 +544,12 @@
     --tw-duration: 700ms;
     transition-duration: 700ms;
   }
+  .backdrop\:bg-black\/80::backdrop {
+    background-color: color-mix(in srgb, #000 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-black) 80%, transparent);
+    }
+  }
   .last\:col-span-2:last-child {
     grid-column: span 2 / span 2;
   }
@@ -596,6 +633,9 @@
     }
     .lg\:right-6 {
       right: calc(var(--spacing) * 6);
+    }
+    .lg\:left-6 {
+      left: calc(var(--spacing) * 6);
     }
     .lg\:block {
       display: block;
@@ -940,4 +980,4 @@ canvas:active {
     }
   }
 }
-</style></head><body><div id="app"></div><link rel="preload" href="model-ab78ad5b.glb" as="fetch" crossorigin><script src="app-492e1b47.js" defer></script></body></html>
+</style></head><body><div id="app"></div><link rel="preload" href="model-ab78ad5b.glb" as="fetch" crossorigin><script src="app-a95d1162.js" defer></script></body></html>
